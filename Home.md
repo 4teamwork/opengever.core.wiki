@@ -5,6 +5,7 @@
 * [[Dokument]]
 * [[Dossier]]
 * [[Eingangskorb]]
+* [[E-Mail]]
 * [[Geschäft]]
 * [[GEVER]]
 * [[Kontakt]]
