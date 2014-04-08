@@ -16,6 +16,7 @@
 
 * [[Aktenzeichen]]
 * Dossier eröffnen
-* [[Dossier abschliessen|gl-dossier-abschliessen]]
-* [[Mail-In in ein Dossier||gl-dossier-mailin]]
+* [[Dossier stornieren|dossier-stornieren]]
+* [[Dossier abschliessen|dossier-abschliessen]]
+* [[Mail-In in ein Dossier|dossier-mailin]]
 * Weiterleitung
