@@ -1,6 +1,7 @@
 # Glossar
 
 * [[Dossier]]
+* [[Eingangskorb]]
 * [[Geschäft]]
 * [[GEVER]]
 * [[Ordnungsposition]]
