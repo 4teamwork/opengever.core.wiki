@@ -1,7 +1,7 @@
 # Glossar
 
-* Registraturplan
-* Ordnungsposition
+* [Registraturplan]
+* [Ordnungsposition]
 * Ordnungssystem
 
 # Geschäftslogik
