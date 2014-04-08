@@ -1,6 +1,6 @@
 # Glossar
 
-* [Registraturplan]
+* [[Registraturplan|registraturplan]]
 * [Ordnungsposition]
 * Ordnungssystem
 
