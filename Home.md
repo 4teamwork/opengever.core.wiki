@@ -1,5 +1,7 @@
 # Glossar
 
+* [[Dossier]]
+* [[GEVER]]
 * [[Registraturplan]]
 * [[Ordnungsposition]]
 * [[Ordnungssystem]]
