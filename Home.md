@@ -9,7 +9,7 @@
 * [[Registraturplan]]
 * [[Rubrik]]
 
-# Geschäftslogik
+# Geschäftslogik / -regeln
 
 * Dossier eröffnen
 * Dossier abschliessen
