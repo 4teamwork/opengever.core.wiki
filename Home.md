@@ -13,5 +13,5 @@
 
 * Aktenzeichen
 * Dossier eröffnen
-* Dossier abschliessen
+* [[Dossier abschliessen|gl-dossier-abschliessen]]
 * Weiterleitung
