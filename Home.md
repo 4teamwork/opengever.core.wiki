@@ -1,5 +1,7 @@
 # Glossar
 
+* [[Aufgabe]]
+* [[Dokument]]
 * [[Dossier]]
 * [[Eingangskorb]]
 * [[Geschäft]]
@@ -8,6 +10,7 @@
 * [[Ordnungssystem]]
 * [[Registraturplan]]
 * [[Rubrik]]
+* [[Subdossier]]
 
 # Geschäftslogik / -regeln
 
