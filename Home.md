@@ -17,4 +17,5 @@
 * [[Aktenzeichen]]
 * Dossier eröffnen
 * [[Dossier abschliessen|gl-dossier-abschliessen]]
+* [[Mail-In in ein Dossier||gl-dossier-mailin]]
 * Weiterleitung
