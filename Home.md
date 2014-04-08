@@ -1,1 +1,10 @@
-Welcome to the opengever.core wiki!
+# Glossar
+
+* [[Registraturplan|registraturplan]]
+* [Ordnungsposition]
+* Ordnungssystem
+
+# Geschäftslogik
+
+* Dossier eröffnen
+* Dossier abschliessen
