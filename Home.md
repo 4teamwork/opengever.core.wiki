@@ -17,6 +17,7 @@
 # Geschäftslogik / -regeln
 
 * [[Aktenzeichen]]
+* Dokument per E-Mail versenden
 * Dossier eröffnen
 * [[Dossier stornieren|dossier-stornieren]]
 * [[Dossier abschliessen|dossier-abschliessen]]
