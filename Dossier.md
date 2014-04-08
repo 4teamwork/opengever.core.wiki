@@ -1,0 +1,1 @@
+Gesamtheit der Unterlagen zu einem Geschäft, die in [[GEVER]] einer [[Rubrik]] zugeordnet wird.
