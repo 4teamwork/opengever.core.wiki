@@ -14,7 +14,7 @@
 
 # Geschäftslogik / -regeln
 
-* Aktenzeichen
+* [[Aktenzeichen]]
 * Dossier eröffnen
 * [[Dossier abschliessen|gl-dossier-abschliessen]]
 * Weiterleitung
