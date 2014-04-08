@@ -1,8 +1,9 @@
 # Glossar
 
-* [[Registraturplan|registraturplan]]
-* [Ordnungsposition]
-* Ordnungssystem
+* [[Registraturplan]]
+* [[Ordnungsposition]]
+* [[Ordnungssystem]]
+* [[Rubrik]]
 
 # Geschäftslogik
 
