@@ -1,11 +1,13 @@
 # Glossar
 
 * [[Aufgabe]]
+* [[Benutzer]]
 * [[Dokument]]
 * [[Dossier]]
 * [[Eingangskorb]]
 * [[Geschäft]]
 * [[GEVER]]
+* [[Kontakt]]
 * [[Ordnungsposition]]
 * [[Ordnungssystem]]
 * [[Registraturplan]]
