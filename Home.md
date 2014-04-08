@@ -1,10 +1,11 @@
 # Glossar
 
 * [[Dossier]]
+* [[Geschäft]]
 * [[GEVER]]
-* [[Registraturplan]]
 * [[Ordnungsposition]]
 * [[Ordnungssystem]]
+* [[Registraturplan]]
 * [[Rubrik]]
 
 # Geschäftslogik
