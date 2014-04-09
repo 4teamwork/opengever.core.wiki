@@ -15,6 +15,7 @@ Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext 
 * [[GEVER]]
 * [[Kontakt]]
 * [[Laufnummer]]
+* [[Mandant]]
 * [[Ordnungsposition]]
 * [[Ordnungssystem]]
 * [[Registraturplan]]
