@@ -5,6 +5,7 @@ Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext 
 * [[Aktenzeichen]]
 * [[Aufgabe]]
 * [[Benutzer]]
+* [[Datei]]
 * [[Dokument]]
 * [[Dossier]]
 * [[Eingangskorb]]
