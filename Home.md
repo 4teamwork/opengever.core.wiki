@@ -22,9 +22,9 @@ Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext 
 # Geschäftslogik / -regeln
 
 Alle relevanten Geschäftsprozesse, die in OneGov GEVER abgebildet werden:
-* Dokument per E-Mail versenden
 * Dossier eröffnen
 * [[Dossier stornieren|dossier-stornieren]]
 * [[Dossier abschliessen|dossier-abschliessen]]
 * [[Mail-In in ein Dossier|dossier-mailin]]
-* Weiterleitung
+* Dokument per E-Mail versenden
+* Weiterleitung aus dem Eingangskorb
