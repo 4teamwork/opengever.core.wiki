@@ -1,1 +1,1 @@
-Unterste Position im [[Ordnungssystem]], welcher [[Dossiers|Dossier]] zugeordnet werden.
+Eine spezielle [[Ordnungsposition]], welche im [[Ordnungssystem]] an unterster Stelle steht. Nur Rubriken können [[Dossiers|Dossier]] zugeordnet werden.
