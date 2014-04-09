@@ -11,6 +11,7 @@ Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext 
 * [[E-Mail]]
 * [[Federführung]]
 * [[Geschäft]]
+* [[Geschäftsvorgang]]
 * [[GEVER]]
 * [[Kontakt]]
 * [[Laufnummer]]
