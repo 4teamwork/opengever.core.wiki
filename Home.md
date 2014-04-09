@@ -13,6 +13,7 @@ Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext 
 * [[Geschäft]]
 * [[GEVER]]
 * [[Kontakt]]
+* [[Laufnummer]]
 * [[Ordnungsposition]]
 * [[Ordnungssystem]]
 * [[Registraturplan]]
