@@ -3,6 +3,7 @@
 Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext des Systems [OneGov GEVER](http://onegov.ch/gever) beschrieben werden.
 
 * [[Aktenzeichen]]
+* [[Aktivität]]
 * [[Aufgabe]]
 * [[Benutzer]]
 * [[Datei]]
@@ -35,4 +36,5 @@ Alle relevanten Geschäftsprozesse, die in OneGov GEVER abgebildet werden:
 * Dokument per E-Mail versenden
 * Aktualisierung des OGDS
 * Generierung von PDF-Darstellungen bei Dokumenten
+* Journalisieren von Aktivitäten
 * Weiterleitung aus dem Eingangskorb
