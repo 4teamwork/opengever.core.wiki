@@ -1,6 +1,6 @@
 # Glossar
 
-Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext des Systems OneGov GEVER beschrieben werden.
+Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext des Systems [OneGov GEVER](http://onegov.ch/gever) beschrieben werden.
 
 * [[Aktenzeichen]]
 * [[Aufgabe]]
