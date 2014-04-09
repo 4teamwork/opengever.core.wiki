@@ -1,1 +1,1 @@
-Jeder schreibberechtigte [[Benutzer]] kann ein [[Dossier]], das sich im Status [[in Bearbeitun]] befindet, stornieren. Das Dossier ist dann im Status [[storniert]].
+Jeder schreibberechtigte [[Benutzer]] kann ein [[Dossier]], das sich im Status [[in Bearbeitung]] befindet, stornieren. Das Dossier ist dann im Status [[storniert]].
