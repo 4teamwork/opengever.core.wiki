@@ -37,4 +37,6 @@ Alle relevanten Geschäftsprozesse, die in OneGov GEVER abgebildet werden:
 * Aktualisierung des OGDS
 * Generierung von PDF-Darstellungen bei Dokumenten
 * Journalisieren von Aktivitäten
+* Aufgabe erstellen
+* Aufgabe delegieren
 * Weiterleitung aus dem Eingangskorb
