@@ -29,4 +29,5 @@ Alle relevanten Geschäftsprozesse, die in OneGov GEVER abgebildet werden:
 * [[Dossier abschliessen|dossier-abschliessen]]
 * [[Mail-In in ein Dossier|dossier-mailin]]
 * Dokument per E-Mail versenden
+* Generierung von PDF-Darstellungen bei Dokumenten
 * Weiterleitung aus dem Eingangskorb
