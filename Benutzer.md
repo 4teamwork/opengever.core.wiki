@@ -1,1 +1,1 @@
-Jede Person, die sich am System [[GEVER]] anmelden kann.
+Jede Person, die sich am System [[GEVER]] anmelden kann. Bemerkung: Noch ergänzen um Unterscheidung aktive und inaktive Benutzer.
