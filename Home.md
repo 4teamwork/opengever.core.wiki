@@ -1,5 +1,8 @@
 # Glossar
 
+Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext des Systems OneGov GEVER beschrieben werden.
+
+* [[Aktenzeichen]]
 * [[Aufgabe]]
 * [[Benutzer]]
 * [[Dokument]]
@@ -18,7 +21,7 @@
 
 # Geschäftslogik / -regeln
 
-* [[Aktenzeichen]]
+Alle relevanten Geschäftsprozesse, die in OneGov GEVER abgebildet werden:
 * Dokument per E-Mail versenden
 * Dossier eröffnen
 * [[Dossier stornieren|dossier-stornieren]]
