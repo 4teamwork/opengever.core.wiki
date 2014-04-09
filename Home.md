@@ -19,6 +19,7 @@ Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext 
 * [[Registraturplan]]
 * [[Rubrik]]
 * [[Subdossier]]
+* [[Unteraufgabe]]
 
 # Geschäftslogik / -regeln
 
