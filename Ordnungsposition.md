@@ -2,7 +2,7 @@ Ein Element innerhalb des [[Ordnungssystems|Ordnungssystem]]. Die Ordnungspositi
 * [[Rubrik]]
 * [[Gruppe]]
 
-### Weitere Informationen 
+### Weitere Infos
 
 Eine Ordnungsposition hat den folgenden Workflow: ...
 
