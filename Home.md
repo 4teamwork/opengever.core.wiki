@@ -40,3 +40,7 @@ Alle relevanten Geschäftsprozesse, die in OneGov GEVER abgebildet werden:
 * Aufgabe erstellen
 * Aufgabe delegieren
 * Weiterleitung aus dem Eingangskorb
+
+# Entwicklung
+
+[[Number-to-text Macro für Excel]]
