@@ -1,0 +1,13 @@
+Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden müssen
+
+- Changelog-eintrag vorhanden/nötig?
+- Package-Version angepasst? (setup.py)
+- Sind UpgradeSteps vorhanden/nötig, falls ja:
+ - Stimmen die Versionen im Upgrade-Step und im metadata.xml überein
+ - Wurde die Versionsnummer der Package-Versionsnummer ensprechend erhöht
+ - Is es eine DB-Schema migration? Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
+- Könnten Kundeninstallationen von den Änderungen betroffen sein?
+- Gibt es neue übersetzungen?
+ - Wurden alle *.po files aktualisiert (de/fr)?
+ - Gibt es `fuzzy` übersetzungen?
+- Test Grün?
