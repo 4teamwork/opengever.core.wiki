@@ -9,7 +9,7 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - Wurde die Versionsnummer der Package-Versionsnummer ensprechend erhöht
  - Is es eine DB-Schema migration? Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
 - Könnten Kundeninstallationen von den Änderungen betroffen sein?
-- Gibt es neue übersetzungen?
+- Gibt es neue Übersetzungen?
  - Wurden alle *.po files aktualisiert (de/fr)?
- - Gibt es `fuzzy` übersetzungen?
+ - Gibt es `fuzzy` Übersetzungen?
 - Test Grün?
