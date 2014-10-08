@@ -3,7 +3,8 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
 - Wird das package released?
   - Changelog-eintrag vorhanden/nötig?
   - Package-Version angepasst? (setup.py)
-- Sind UpgradeSteps vorhanden/nötig, falls ja:
+- Sind UpgradeSteps vorhanden/nötig:
+ - Wurden Änderungen vorgenommen, die ein Upgrade erfordern?
  - Stimmen die Versionen im Upgrade-Step und im metadata.xml überein
  - Wurde die Versionsnummer der Package-Versionsnummer ensprechend erhöht
  - Is es eine DB-Schema migration? Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
