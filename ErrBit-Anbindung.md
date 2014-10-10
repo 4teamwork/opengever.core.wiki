@@ -1,0 +1,15 @@
+ErrBit Ignore file:
+```json
+{
+  "exception_msg": [
+    ".*Couldn't lock .*\\.lock",
+    ".*PreconditionFailed.*",
+    ".*Token 'ATOM' required, u'AND' found.*",
+    ".*{'info': 'NDS error: failed authentication (-669)', 'desc': 'Invalid credentials'}.*",
+    ".*info': '80090308: LdapErr: DSID-0C0903A9, comment: AcceptSecurityContext error.*"
+  ]
+}
+```
+
+See https://github.com/4teamwork/errbit-python#ignore-file for more information.
+
