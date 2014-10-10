@@ -1,3 +1,5 @@
+See https://github.com/4teamwork/errbit-python#ignore-file for more information.
+
 ErrBit Ignore file:
 ```json
 {
@@ -11,5 +13,4 @@ ErrBit Ignore file:
 }
 ```
 
-See https://github.com/4teamwork/errbit-python#ignore-file for more information.
-
+Default path for the configuration file is: `/home/zope/.errbit/errbit_ignore.json`
