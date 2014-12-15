@@ -40,3 +40,6 @@ create a dependency graph dotfile
 
 create a dependency graph pdf
 `pstopdf snakefood/dependencies.dot`
+
+or do it all at once 
+`bin/sfood -i opengever | bin/sfood-cluster -f snakefood/clusters | bin/sfood-graph | dot -Tps | pstopdf -i`
