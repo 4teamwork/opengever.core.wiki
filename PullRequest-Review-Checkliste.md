@@ -10,6 +10,7 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - Is es eine DB-Schema migration? Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
 - Könnten Kundeninstallationen von den Änderungen betroffen sein?
 - Gibt es neue Übersetzungen?
+  - Sind alle msg-Strings in Übersetzungen Unicode?
  - Wurden alle *.po files aktualisiert (de/fr)?
  - Gibt es `fuzzy` Übersetzungen?
 - Test Grün?
