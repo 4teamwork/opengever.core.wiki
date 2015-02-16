@@ -7,7 +7,9 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - Wurden Änderungen vorgenommen, die ein Upgrade erfordern?
  - Stimmen die Versionen im Upgrade-Step und im metadata.xml überein
  - Wurde die Versionsnummer der Package-Versionsnummer ensprechend erhöht
- - Is es eine DB-Schema migration? Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
+- Is es eine DB-Schema migration?
+ - Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
+ - Wurde alle Columns/Änderungen aus dem Modell in einer DB-Schema migration nachgeführt.
 - Könnten Kundeninstallationen von den Änderungen betroffen sein?
 - Gibt es neue Übersetzungen?
   - Sind alle msg-Strings in Übersetzungen Unicode?
