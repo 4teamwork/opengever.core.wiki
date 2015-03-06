@@ -1,5 +1,8 @@
-Makro AutoOpen erstellen
-
+# Einrichtung
+* Word öffnen
+* Extras->Makro->Makros...
+* `AutoOpen` erstellen
+* Folgendes Makro einfügen
 ```vba
 Sub AutoOpen()
 '
@@ -21,4 +24,3 @@ Set oStory = Nothing
 
 End Sub
 ```
-
