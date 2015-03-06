@@ -1,6 +1,6 @@
 Makro AutoOpen erstellen
 
-```
+```vba
 Sub AutoOpen()
 '
 ' UpdateDocprops Makro
