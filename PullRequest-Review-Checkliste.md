@@ -16,3 +16,5 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - Wurden alle *.po files aktualisiert (de/fr)?
  - Gibt es `fuzzy` Übersetzungen?
 - Test Grün?
+
+- Ist die Änderung in der Trackingliste der Bugs/Features aktualisiert?
