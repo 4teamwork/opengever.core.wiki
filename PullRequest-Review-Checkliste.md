@@ -12,9 +12,10 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - Wurde alle Columns/Änderungen aus dem Modell in einer DB-Schema migration nachgeführt.
 - Könnten Kundeninstallationen von den Änderungen betroffen sein?
 - Gibt es neue Übersetzungen?
-  - Sind alle msg-Strings in Übersetzungen Unicode?
+ - Sind alle msg-Strings in Übersetzungen Unicode?
  - Wurden alle *.po files aktualisiert (de/fr)?
  - Gibt es `fuzzy` Übersetzungen?
+ - Wird die richtige i18n-domain verwendet? (Copy-Paste Fehler sind hier häufig)
 - Test Grün?
 
 - Ist die Änderung in der Trackingliste der Bugs/Features aktualisiert?
