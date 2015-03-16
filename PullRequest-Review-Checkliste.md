@@ -4,10 +4,12 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
   - Changelog-eintrag vorhanden/nötig?
   - Package-Version angepasst? (setup.py)
 - Sind UpgradeSteps vorhanden/nötig:
+ - Retroaktive Veränderungen nur bei Korrekturen am Upgradestep
+ - 1 Commit pro Upgradestep bzw. 1 Upgradestep pro ProfileVersion bump
  - Wurden Änderungen vorgenommen, die ein Upgrade erfordern?
  - Stimmen die Versionen im Upgrade-Step und im metadata.xml überein
  - Wurde die Versionsnummer der Package-Versionsnummer ensprechend erhöht
-- Is es eine DB-Schema migration?
+- Gibts es eine DB-Schema migration?
  - Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
  - Wurde alle Columns/Änderungen aus dem Modell in einer DB-Schema migration nachgeführt.
  - Sind constraint-namen maximal 30 Zeichen lang? (Oracle-restriktion)
