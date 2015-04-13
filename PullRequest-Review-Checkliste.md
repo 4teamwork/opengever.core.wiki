@@ -19,6 +19,7 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - Wurden alle *.po files aktualisiert (de/fr)?
  - Gibt es `fuzzy` Übersetzungen?
  - Wird die richtige i18n-domain verwendet? (Copy-Paste Fehler sind hier häufig)
+- Wenn bei Schema-definitionen `missing_value` spezifiziert ist muss immer auch `default` auf den gleichen Wert gesetzt werden
 - Test Grün?
 
 - Ist die Änderung in der Trackingliste der Bugs/Features aktualisiert?
