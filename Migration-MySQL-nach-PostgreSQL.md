@@ -34,9 +34,7 @@ load database
  CAST type datetime to timestamptz
                 drop default drop not null using zero-dates-to-null,
       type date drop not null drop default using zero-dates-to-null
-
- BEFORE LOAD DO
- $$ create schema if not exists opengever; $$;
+;
 ```
 
 Dies ist eine minimale Konfiguration welche bei ersten Tests gut funktioniert hat. Evtl. müssen wir aber den Typ von bestimmten Columns noch explizit casten, da es keine 1:1 Entsprechung der Datentypen zwischen MySQL und PostgreSQL gibt. Wichtig: Keinen `search_path` angeben, da sonst unsere Tabellen nicht in das `public` Schema migriert werden und SQLAlchemy sie nicht findet (ausser wir setzen dort denselben `search_path` pro connection).
