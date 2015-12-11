@@ -8,3 +8,4 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen
 - Release neue GEVER Version im KGS (`develop` kopieren, symlink `latest` aktualisieren).
 - test.onegovgever.ch mit neuer GEVER-version aktualisieren.
 - Bei Major-Release neuen Artikel auf [onegov.ch](http://www.onegov.ch/gever/aktuell) erstellen.
+- Via Slack informieren.
