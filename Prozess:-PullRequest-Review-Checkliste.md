@@ -1,7 +1,7 @@
 Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden müssen
 
 - Wird das package released?
-  - Changelog-eintrag vorhanden/nötig?
+  - Changelog-Eintrag vorhanden/nötig?
   - Package-Version angepasst? (setup.py)
 - Sind UpgradeSteps vorhanden/nötig:
  - Retroaktive Veränderungen nur bei Korrekturen am Upgradestep
