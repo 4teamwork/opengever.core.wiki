@@ -1,23 +1,20 @@
-Folgendes Macro erzwingt den Datentyp `Text` für Referenznummern.
+# Im Excel konvertieren
 
-Excel hat den Bug, dass das Anpassen des Datentyps auf einer Zelle nicht gespeichert wird. Die Zelle muss erst bearbeitet werden, damit sie korrekt gespeichert wird.
+## Blattschutz aufheben
+Die Option ist nur verfügbar, wenn das Sheet unprotected ist:
 
-Dieses Makro fügt bei Zellen ein `'` vor die Nummer. Dies ist eine Anweisung an Excel, die Zelle als Text zu interpretieren und wird nicht angezeigt.
+`Extras` -> `Schutz` -> `Blattschutz aufheben`
 
-Das Script startet bei Zelle `7`. Dies ist die erste Position für Referenznummern. Der Endpunkt ist auf `100` gesetzt und muss entsprechend angepasst werden.
-```
-Sub TextCells()
-'
-' TextCells Macro
-'
-Dim i As Integer
-Dim j As Integer
+`Tools` -> `Protection` -> `Unprotect Sheet`
 
-For i = 7 To 100
-    If Cells(i, 1).Value <> "" Then
-        Cells(i, 1).Value = "'" & Cells(i, 1).Value
-    End If
-Next i
-'
-End Sub
-```
+## Daten konvertieren
+Zellen mit Aktenzeichen selektieren -> `Daten -> Text in Spalten...` -> `Weiter >` -> `Weiter >` -> Datenformat der Spalten: ​*Text*​ -> `Fertigstellen`
+
+Zellen mit Aktenzeichen selektieren -> `Data -> Text to Columns...` -> `Next >` -> `Next >` -> Column data format: ​*Text*​ -> `Finish`
+
+
+# Mit Makro konvertieren
+
+ACHTUNG: Excel konvertiert gewisse Ordnungspositionen z.T. "heimlich" als Zahlen. Die Ordnungspositionen (Spalte A) müssen jedoch zwingend als Text abgespeichert werden. Siehe hierzu http://stackoverflow.com/questions/8181749/adding-appostrophe-in-every-field-in-particular-column-for-excel : In Excel in den VB-Modus wechseln (Entwicklertools aktivieren!) und im "Direktfenster" (Immediate Window) folgendes eingeben:
+
+```for each v in range("A6:A1000") : v.value = "'" & v.value : next```
