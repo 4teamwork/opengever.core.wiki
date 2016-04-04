@@ -1,4 +1,4 @@
-# Im Excel konvertieren
+# Im Excel konvertieren (empfohlen)
 
 ## Blattschutz aufheben
 Die Option ist nur verfügbar, wenn das Sheet unprotected ist:
