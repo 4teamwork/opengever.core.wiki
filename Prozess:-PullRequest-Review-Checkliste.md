@@ -8,13 +8,14 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
  - 1 Commit pro Upgradestep bzw. 1 Upgradestep pro ProfileVersion bump
  - Wurden Änderungen vorgenommen, die ein Upgrade erfordern?
  - Stimmen die Versionen im Upgrade-Step und im metadata.xml überein
- - Wurde die Versionsnummer der Package-Versionsnummer ensprechend erhöht
+ - Wurde die Versionsnummer der Package-Versionsnummer entsprechend erhöht
 - Gibts es eine DB-Schema migration?
  - Wurden die Versionsnummern in der Migratsionsklasse richtig eingetragen?
  - Wurde alle Columns/Änderungen aus dem Modell in einer DB-Schema migration nachgeführt.
  - Sind constraint-namen maximal 30 Zeichen lang? (Oracle-restriktion)
  - Schema-Migrationen müssen mit PostgreSQL und MySQL getestet werden
 - Könnten Kundeninstallationen von den Änderungen betroffen sein?
+- Gibt es neue Funktionalität mit einem Dokument? Funktioniert das auch mit einem Mail?
 - Gibt es neue Übersetzungen?
  - Sind alle msg-Strings in Übersetzungen Unicode?
  - Wurden alle *.po files aktualisiert (de/fr)?
