@@ -1,1 +1,0 @@
-Eine spezielle [[Ordnungsposition]], welche im [[Ordnungssystem]] an unterster Stelle steht. Nur in einer Rubriken können [[Dossiers|Dossier]] erstellt werden.
