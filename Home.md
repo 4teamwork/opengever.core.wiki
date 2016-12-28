@@ -1,29 +1,4 @@
-# Glossar
 
-Wichtige Begriffe im Umfeld von GEVER, deren Anwendung und Bedeutung im Kontext des Systems [OneGov GEVER](http://onegov.ch/gever) beschrieben werden.
-
-* [[Aktenzeichen]]
-* [[Aktivität]]
-* [[Aufgabe]]
-* [[Benutzer]]
-* [[Datei]]
-* [[Dokument]]
-* [[Dossier]]
-* [[Eingangskorb]]
-* [[E-Mail]]
-* [[Federführung]]
-* [[Geschäft]]
-* [[Geschäftsvorgang]]
-* [[GEVER]]
-* [[Kontakt]]
-* [[Laufnummer]]
-* [[Mandant]]
-* [[Ordnungsposition]]
-* [[Ordnungssystem]]
-* [[Registraturplan]]
-* [[Rubrik]]
-* [[Subdossier]]
-* [[Unteraufgabe]]
 
 # Geschäftslogik / -regeln
 
