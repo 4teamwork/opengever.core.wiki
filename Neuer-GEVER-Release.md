@@ -7,6 +7,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen
 - [Development pinnings](https://github.com/4teamwork/kgs/blob/master/release/opengever/develop) im [KGS](https://github.com/4teamwork/kgs/) für neue Releases anpassen.
 - dev.ongeovgever.ch aktualisieren.
 - Release neue GEVER Version im KGS (`develop` kopieren, symlink `latest` aktualisieren).
+- Bei einem Major-Release sicherstellen, dass der Stable-Branche existiert und dort die KGS version im extends statt dem develop KGS verwenden.
 - test.onegovgever.ch mit neuer GEVER-version aktualisieren.
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
 - Bei Major-Release neuen Artikel auf [onegov.ch](http://www.onegov.ch/gever/aktuell) erstellen.
