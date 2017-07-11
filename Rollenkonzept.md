@@ -13,7 +13,7 @@ Wir verwenden die Standard Plone Rollen (Reader/Editor/Contributor etc.) folgend
 - Gremium-SachbearbeiterIn (CommitteeResponsible)
 - Gremium-Mitglied (CommitteeMember)
 
-# committee container
+## committee container
 GEVER-Benutzer (Member):
 - ansehen
 Gremien-Administrator (CommitteeAdministrator):
@@ -33,7 +33,7 @@ Gremium-Verantwortlicher:
 - Aktuelle periode abschliessen
 - deaktivieren
 
-### Sitzung
+## Sitzung
 Gremium-Mitglied:
 - ansehen
 Gremium-Verantwortlicher:
@@ -42,6 +42,6 @@ Gremium-Verantwortlicher:
 - protokollieren
 - abschliessen
 
-### Antrag
+## Antrag
 
-#### Dokument / Mail
+## Dokument / Mail
