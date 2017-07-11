@@ -6,7 +6,7 @@ Wir verwenden die Standard Plone Rollen (Reader/Editor/Contributor etc.) folgend
  - Administrator (Kann Anpassungen am Ordnungssystem vornehmen, kann Berechtigungsanpassungen vornehmen)
  - Rolemanager (kann Berechtigungsanpassungen vornehmen)
 
-Weitere Überlegungen zu Gremien:
+# Weitere Überlegungen zu Gremien:
 
 - Gremien-TeilnehmerIn (CommitteeReader)
 - Gremien-AdministratorIn (CommitteeAdministrator)
