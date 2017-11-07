@@ -2,7 +2,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - `development-packages` im [sources.cfg](https://github.com/4teamwork/opengever.core/blob/master/sources.cfg) überprüfen. Seit neuem sollten bis auf wenige Ausnahmen keine development-packages definiert sein. Im Moment brauchen wir `opengever.maintenance` und `collective.js.timeago` immer von Source.
 - Bei Bedarf Changelog in opengever.core zusammenlegen und via longtest checken.
 - Upgrade-Steps von letztem zu aktuellem Release auf PostgreSQL, Oracle testen (insbes. SQL-Schema-Migrationen)
-- Neuen Release von [opengever.core](https://github.com/4teamwork/opengever.core) erstellen. Dabei wird neu automatisch ein Version-Pinning für `opengever.core` mit der erstellten Version im versions.cfg hinzugefügt und nach dem Release wieder entfernt. Diff von `zest.releaser` sorgfältig überprüfen!
+- Neuen Release von [opengever.core](https://github.com/4teamwork/opengever.core) erstellen. Dabei wird neu automatisch ein Version-Pinning für `opengever.core` mit der erstellten Version im versions.cfg hinzugefügt und nach dem Release wieder entfernt. ⚠️ Diff von `zest.releaser` sorgfältig überprüfen!
 - _Deprecated_: Evtl. [Development pinnings](https://github.com/4teamwork/kgs/blob/master/release/opengever/develop) im [KGS](https://github.com/4teamwork/kgs/) für neue Releases anpassen.
 - test.onegovgever.ch mit neuer GEVER-version aktualisieren.
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
