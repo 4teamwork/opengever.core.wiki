@@ -7,5 +7,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - test.onegovgever.ch mit neuer GEVER-version aktualisieren.
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
 - Bei Major-Release neuen Artikel auf [onegov.ch](http://www.onegov.ch/gever/aktuell) erstellen.
+- Bei Major-Release neuste ruby version für sablon von Ruby Team fragen.
+- Bei Major-Release neuste Bumblebee version von Ruby Team fragen.
 - Bei einem Bugfix-Release mit backport Changelog im master aktualisieren.
 - Via Slack informieren (auch bei Minor, da nun relevant wegen CL-cleanup)
