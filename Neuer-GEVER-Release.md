@@ -13,3 +13,5 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - Ansible Playbook anpassen falls nötig (@siegy22 fragen, bezüglich ruby Versionen)
 - Bei einem Bugfix-Release mit backport Changelog im master aktualisieren.
 - Via Slack informieren (auch bei Minor, da nun relevant wegen CL-cleanup)
+
+Falls releases auf pypi nicht erscheinen kann mit `curl -X PURGE https://pypi.python.org/simple/<eggname>` ein CDN purge durchgeführt werden.
