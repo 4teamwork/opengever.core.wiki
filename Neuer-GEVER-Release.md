@@ -14,4 +14,8 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - Bei einem Bugfix-Release mit backport Changelog im master aktualisieren.
 - Via Slack informieren (auch bei Minor, da nun relevant wegen CL-cleanup)
 
-Falls releases auf pypi nicht erscheinen kann mit `curl -X PURGE https://pypi.python.org/simple/<eggname>` ein CDN purge durchgeführt werden.
+Falls releases auf pypi nicht erscheinen muss u.U. ein CDN purge durchgeführt werden:
+
+```
+for ip in $(dig +short pypi.python.org); do url="https://$ip/simple/<eggname>/"; echo "Purging $url..."; curl -H 'Host: pypi.python.org' --insecure -XPURGE $url; done
+```
