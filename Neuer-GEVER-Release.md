@@ -1,4 +1,5 @@
 Hier eine kurze Checkliste um einen neuen Release zu erstellen:
+- dev.onegovgever.ch mit neuer GEVER-version aktualisieren.
 - `development-packages` im [sources.cfg](https://github.com/4teamwork/opengever.core/blob/master/sources.cfg) überprüfen. Seit neuem sollten bis auf wenige Ausnahmen keine development-packages definiert sein. Im Moment brauchen wir `opengever.maintenance` und `collective.js.timeago` immer von Source.
 - Bei Bedarf Changelog in opengever.core zusammenlegen und via longtest checken.
 - Upgrade-Steps von letztem zu aktuellem Release auf PostgreSQL, Oracle testen (insbes. SQL-Schema-Migrationen)
