@@ -16,17 +16,18 @@ Ich würde vorschlagen, Issues auf diesen drei Achsen anzugehen:
   *(Von jüngstem zu älteren Releases abarbeiten - Fehler die erst vor kurzem eingebaut wurden, sind i.d.R. auch einfacher wieder auszubauen und man erinnert sich eher noch daran, wo vor kurzem etwas angepasst wurde)*
 
 Queries:
-[2018.4.0.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.4.0.dev0)
 
-[2018.3.6.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.6.dev0)
-[2018.3.5.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.5.dev0)
-[2018.3.5](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.5) *(Aktueller Relrease bei SG)*
-[2018.3.4](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.4)
-[2018.3.2](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.2)
-[2018.3.1](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.1)
-[2018.3.0.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.0.dev0)
+- [2018.4.0.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.4.0.dev0)
 
-[2017.6.8](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2017.6.8) *(Aktueller Release bei ZG)*
+- [2018.3.6.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.6.dev0)
+- [2018.3.5.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.5.dev0)
+- [2018.3.5](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.5) *(Aktueller Relrease bei SG)*
+- [2018.3.4](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.4)
+- [2018.3.2](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.2)
+- [2018.3.1](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.1)
+- [2018.3.0.dev0](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2018.3.0.dev0)
+
+- [2017.6.8](https://sentry.4teamwork.ch/sentry/onegov-gever/?query=is%3Aunresolved+first-release%3A2017.6.8) *(Aktueller Release bei ZG)*
 
 ## Issue triagieren
 
