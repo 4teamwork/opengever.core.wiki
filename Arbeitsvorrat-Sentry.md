@@ -41,10 +41,15 @@ Queries:
     - Prüfen, ob das Problem im aktuellen `master` ebenfalls noch reproduziert werden kann
 
 - Falls das Problem noch besteht, GitHub issue (via Button in Sentry) mit "steps to reproduce" erfassen
-- Falls nicht: PR ausfindig machen welcher das Problem gelöst hat, in die Sentry issue kommentieren (z.B. [so](https://sentry.4teamwork.ch/sentry/onegov-gever/issues/5537/activity/)) und Issue auf die entsprechende Version resolven.
+- Falls nicht: PR ausfindig machen welcher das Problem gelöst hat, in die Sentry issue kommentieren (s.U.) und Issue auf die entsprechende Version resolven.
 
 - Issue unassignen (ihr must nicht zwangsläufig die issue gleich lösen, ggf. kann dies auch jemand anders) und Erkenntnisse als Kommentar hinterlassen.
 
 ## Issue lösen
 
 - PR mit dem Fix erstellen, und die erstellte Issue closen. Nachdem der PR gemerged ist, Sentry issue auf den entsprechenden Release resolven, PR in Kommentar hinterlassen.
+
+Bitte beim resolven von Issues versuchen, ein einheitliches Schema verwenden:
+```
+Fixed in https://github.com/4teamwork/opengever.core/pull/xyz (2018.3.0)
+```
