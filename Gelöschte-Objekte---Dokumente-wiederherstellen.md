@@ -44,4 +44,12 @@ Werden Dokumente fälschlicherweise endgültig gelöscht, dies ist zurzeit nur v
 </zodb_db>
 ```
 
-* Anschliessend kann via bin/instance0 debug auf die Objekte zugegriffen werden, bzw. Pfäde zu Blobs ausgelesen werden.
+* Anschliessend kann via bin/instance0 debug auf die Objekte zugegriffen werden, bzw. Pfäde zu Blobs ausgelesen werden. Oder es kann ein zexp erstellt werden:
+```
+from opengever.maintenance import dm
+dm()
+
+obj = plone.unrestrictedTraverse('fd/2018/sonstiges/projekte')
+obj.manage_exportObject()
+````
+Anschliessend befindet sich das `*.zexp` im Verzeichnis `var/instance0`. Dieses kann anschliessend ins `var/instance0/import` verschoben werden und via ZMI importiert werden.
