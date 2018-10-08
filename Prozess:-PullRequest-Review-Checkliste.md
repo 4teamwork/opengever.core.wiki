@@ -10,6 +10,8 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
   - 1 Commit pro Upgradestep bzw. 1 Upgradestep pro ProfileVersion bump
   - Wurden Änderungen vorgenommen, die einen Upgrade erfordern?
 
+- Sind UpgradeSteps deferrable, oder können gewisse Schritte des Upgrades konditional ausgeführt werden?
+
 - Gibts es eine DB-Schema migration?
   - Wurden die Versionsnummern in der Migratisonsklasse richtig eingetragen?
   - Wurde alle Columns/Änderungen aus dem Modell in einer DB-Schema migration nachgeführt.
