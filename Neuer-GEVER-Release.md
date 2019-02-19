@@ -6,7 +6,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - Neuen Release von [opengever.core](https://github.com/4teamwork/opengever.core) erstellen. Dabei wird neu automatisch ein Version-Pinning für `opengever.core` mit der erstellten Version im `versions.cfg` hinzugefügt und nach dem Release wieder entfernt. ⚠️   Diff von `zest.releaser` sorgfältig überprüfen!
 - test.onegovgever.ch mit neuer GEVER-version aktualisieren.
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
-- Bei Major-Release neuen Artikel auf [onegov.ch](http://www.onegov.ch/gever/aktuell) erstellen.
+- Bei Major-Release Release Notes auf [docs.onegovgever.ch](https://docs.onegovgever.ch/release-notes/) erstellen.
 - [optional] Bei Major-Release Sablon updaten, falls möglich/nötig (@siegy22 fragen)
 - [optional] Bei Major-Release Bumblebee updaten falls möglich (@siegy22 fragen)
 - [optional] Bei Major-Release Gever-Portal updaten falls möglich (@siegy22 fragen)
