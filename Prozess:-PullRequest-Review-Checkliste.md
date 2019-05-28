@@ -1,9 +1,5 @@
 Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden müssen
 
-- Wird das package released?
-  - Changelog-Eintrag vorhanden/nötig?
-  - Package-Version angepasst? (setup.py)
-
 - Usermigration: muss nachegführt werden wenn usernamen als string gespeichert werden
 - Sind UpgradeSteps vorhanden/nötig:
   - Retroaktive Veränderungen nur bei Korrekturen am Upgradestep
@@ -20,6 +16,7 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
 
 - Könnten Kundeninstallationen von den Änderungen betroffen sein?
 - Gibt es neue Funktionalität mit einem `Dokument`? Funktioniert das auch mit einem `Mail`?
+- Wurde etwas an der `Aufgabe` angepasst? Funktioniert das auch mit einer `Weiterleitung`?
 - Gibt es neue Übersetzungen?
   - Sind alle msg-Strings in Übersetzungen Unicode?
   - Wird die richtige i18n-domain verwendet? (Copy-Paste Fehler sind hier häufig)
@@ -27,3 +24,8 @@ Beinhaltet eine kurze Liste möglicher Dinge, die bei einem PR beachtet werden m
 - Wenn bei Schema-definitionen `missing_value` spezifiziert ist muss immer auch `default` auf den gleichen Wert gesetzt werden
 
 - Ist die Änderung in der Trackingliste der Bugs/Features aktualisiert?
+
+- Wird das package released?
+  - Changelog-Eintrag vorhanden/nötig?
+  - Package-Version angepasst? (setup.py)
+
