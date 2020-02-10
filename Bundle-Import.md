@@ -1,0 +1,81 @@
+# Vorbereitung
+
+- Share mit Bundle mounten
+
+  Bsp. `/etc/fstab`:
+  ```
+  //fmh42/_ImportBundles /media/import_bundles cifs uid=zope,gid=zope,ro,credentials=/etc/.credentials_cifs2 0 0
+  ```
+
+- Evtl. Pfad- und Gruppenmapping definieren in `~/.opengever/bundle_ingestion/settings.json`
+resp. `/apps/.opengever/bundle_ingestion/settings.json`
+
+  Bsp.
+  ```
+  {
+      "unc_mounts": {
+          "files/": "/media/import_bundles/TD/files"
+      }
+  }
+  ```
+
+- GEVER Mandant herunterfahren und vorhande Daten löschen
+  ```
+  bin/supervisorctl shutdown
+  ```
+  Filestorage, Blobstorage und Solr Data löschen
+
+- Mandant in OGDS löschen, falls bereits einer vorhanden war.
+  ```
+  delete from org_units where unit_id='fmh';
+  delete from admin_units where unit_id='fmh';
+  ```
+
+# Durchführung der Migration
+
+- Evtl. Cronjobs deaktivieren (ogds sync, packen)
+
+- Falls nötig (nur bei grossen Migrationen), ZODB cache size auf 0 setzen um Memory-Verbrauch zu limitieren:
+  ```
+  [instance0]
+  zodb-cache-size = 0
+  ```
+- Buildouten und Dienste starten:
+  ```
+  bin/buildout
+  sudo -u zope bin/supervisord
+  ```
+
+- Mandant neu aufsetzen: Im ZMI "GEVER installieren"
+
+- Bumblebee feature flag deaktivieren (in Portal Registry)
+`opengever.bumblebee.interfaces.IGeverBumblebeeSettings.is_feature_enabled`
+
+- Falls Solr verwendet wird, `SearchableText` und `Description` Index löschen. Damit wird eine unnötige Indizierung im Portal Catalog verhindert (`portal_catalog/manage_catalogIndexes`).
+
+- Bundle (nur .json Files) nach var/bundles kopieren.
+
+- Evtl. Pfad für Dokumente anpassen (Mapping funktioniert nur mit UNC Pfaden)
+  ```
+  vim documents.json
+  :%s/files\//\/media\/import_bundles\/TD\/files\//g
+  ```
+
+- Sicherstellen dass ZEO und Tika laufen
+
+- Instanzen, Memmon und HttpOk stoppen
+
+- Falls, deploy User != zope: migration.log anlegen:
+  ```
+  touch migration.log
+  sudo chown zope:zope migration.log 
+  ```
+
+- Screen starten: `screen -L -S bundle-import`
+
+- Import starten, Bumblebee Checksummen berechnen und Solr Indizieren
+  ```
+  sudo -u zope bin/instance0 import var/bundles/TD && \
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m reindex && \
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/activate_solr.py
+  ```
