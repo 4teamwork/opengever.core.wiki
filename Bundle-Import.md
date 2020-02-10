@@ -4,7 +4,7 @@
 
   Bsp. `/etc/fstab`:
   ```
-  //fmh42/_ImportBundles /media/import_bundles cifs uid=zope,gid=zope,ro,credentials=/etc/.credentials_cifs2 0 0
+  //server/bundles-share /media/import_bundles cifs uid=zope,gid=zope,ro,credentials=/etc/.credentials_cifs2 0 0
   ```
 
 - Evtl. Pfad- und Gruppenmapping definieren in `~/.opengever/bundle_ingestion/settings.json`
