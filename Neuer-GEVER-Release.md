@@ -4,7 +4,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - Bei Bedarf Changelog in opengever.core zusammenlegen und via longtest checken.
 - Upgrade-Steps von letztem zu aktuellem Release auf PostgreSQL, Oracle testen (insbes. SQL-Schema-Migrationen)
 - Neuen Release von [opengever.core](https://github.com/4teamwork/opengever.core) erstellen. Dabei wird neu automatisch ein Version-Pinning für `opengever.core` mit der erstellten Version im `versions.cfg` hinzugefügt und nach dem Release wieder entfernt. ⚠️   Diff von `zest.releaser` sorgfältig überprüfen!
-  - GEVER-UI release erstellen
+  - [GEVER-UI release erstellen](https://github.com/4teamwork/gever-ui#release-management)
   - bumblebee compatibility release nötig?
   - portal combaptibility release nötig?
 - test.onegovgever.ch mit neuer GEVER-version aktualisieren.
