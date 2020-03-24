@@ -15,7 +15,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - [optional] Bei Major-Release Gever-Portal updaten falls möglich (@siegy22 fragen)
 - Ansible Playbook anpassen falls nötig (@siegy22 fragen, bezüglich ruby Versionen)
 - Bei einem Bugfix-Release mit backport Changelog im master aktualisieren.
-- Via Slack informieren (auch bei Minor, da nun relevant wegen CL-cleanup)
+- Via Slack im `#python` Channel informieren (auch bei Minor, da nun relevant wegen CL-cleanup)
 
 Falls releases auf pypi nicht erscheinen muss u.U. ein CDN purge durchgeführt werden:
 
