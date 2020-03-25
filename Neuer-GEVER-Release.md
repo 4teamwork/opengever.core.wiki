@@ -1,7 +1,7 @@
 Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - `development-packages` im [sources.cfg](https://github.com/4teamwork/opengever.core/blob/master/sources.cfg) überprüfen. Seit neuem sollten bis auf wenige Ausnahmen keine development-packages definiert sein. Im Moment brauchen wir `opengever.maintenance` und `collective.js.timeago` immer von Source.
 - Bei Bedarf Changelog in opengever.core zusammenlegen und via longtest checken.
-- Upgrade-Steps von letztem zu aktuellem Release auf PostgreSQL, Oracle testen (insbes. SQL-Schema-Migrationen)
+- Bevor Zug update: Upgrade-Steps von letztem zu aktuellem Release auf PostgreSQL, Oracle testen (insbes. SQL-Schema-Migrationen)
 - Neuen Release von [opengever.core](https://github.com/4teamwork/opengever.core) erstellen. Dabei wird neu automatisch ein Version-Pinning für `opengever.core` mit der erstellten Version im `versions.cfg` hinzugefügt und nach dem Release wieder entfernt. ⚠️   Diff von `zest.releaser` sorgfältig überprüfen!
   - [GEVER-UI release erstellen](https://github.com/4teamwork/gever-ui#release-management)
   - bumblebee compatibility release nötig?
