@@ -79,3 +79,38 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m reindex && \
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/activate_solr.py
   ```
+
+# Weiteres Bundle importieren
+
+- Bumblebee feature flag deaktivieren (in Portal Registry)
+`opengever.bumblebee.interfaces.IGeverBumblebeeSettings.is_feature_enabled`
+
+- Solr deaktivieren (in Portal Registry)
+`opengever.base.interfaces.ISearchSettings.use_solr`
+
+- Bundle (nur .json Files) nach var/bundles kopieren.
+
+- Evtl. Pfad für Dokumente anpassen (Mapping funktioniert nur mit UNC Pfaden)
+  ```
+  vim documents.json
+  :%s/files\//\/media\/import_bundles\/TD\/files\//g
+  ```
+
+- Sicherstellen dass ZEO und Tika laufen
+
+- Instanzen, Memmon und HttpOk stoppen
+
+- Falls, deploy User != zope: migration.log anlegen:
+  ```
+  touch migration.log
+  sudo chown zope:zope migration.log 
+  ```
+
+- Screen starten: `screen -L -S bundle-import`
+
+- Import starten, Bumblebee Checksummen berechnen und Solr Indizieren
+  ```
+  sudo -u zope bin/instance0 import var/bundles/TD && \
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m reindex && \
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/activate_solr.py
+  ```
