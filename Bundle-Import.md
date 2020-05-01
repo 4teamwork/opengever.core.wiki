@@ -51,6 +51,8 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
 - Bumblebee feature flag deaktivieren (in Portal Registry)
 `opengever.bumblebee.interfaces.IGeverBumblebeeSettings.is_feature_enabled`
 
+- Solr deaktivieren (in Portal Registry) `opengever.base.interfaces.ISearchSettings.use_solr`
+
 - Falls Solr verwendet wird, `SearchableText` und `Description` Index löschen. Damit wird eine unnötige Indizierung im Portal Catalog verhindert (`portal_catalog/manage_catalogIndexes`).
 
 - Bundle (nur .json Files) nach var/bundles kopieren.
