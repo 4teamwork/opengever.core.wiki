@@ -8,7 +8,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
   - portal combaptibility release nötig?
 - test.onegovgever.ch mit neuer GEVER-Version aktualisieren.
   - `opengever.core`-Version im extends der beiden test- policies von [opengever.hatchery](https://github.com/4teamwork/opengever.hatchery) anpassen
-  - Deployments auf dem Server updaten mit `update_deployment -f`
+  - Deployments auf dem Server updaten mit `update_deployment -f`. Die beiden Deployments sind im gleichen Cluster und müssen nacheinander aktualisiert werden.
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
 - `opengever.core`-Version von [opengever.ftw](https://github.com/4teamwork/opengever.ftw) anpassen.
 - Bei Major-Release Release Notes auf [docs.onegovgever.ch](https://docs.onegovgever.ch/release-notes/) erstellen.
