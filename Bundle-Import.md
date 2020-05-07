@@ -78,7 +78,7 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
 - Import starten, Bumblebee Checksummen berechnen und Solr Indizieren
   ```
   sudo -u zope bin/instance0 import var/bundles/TD && \
-  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m reindex && \
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m index-checksums && \
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/activate_solr.py
   ```
 
@@ -113,6 +113,6 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
 - Import starten, Bumblebee Checksummen berechnen und Solr Indizieren
   ```
   sudo -u zope bin/instance0 import var/bundles/TD && \
-  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m reindex && \
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m index-checksums && \
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/activate_solr.py
   ```
