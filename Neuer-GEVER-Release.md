@@ -7,10 +7,9 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
   - bumblebee compatibility release nötig?
   - portal combaptibility release nötig?
 - test.onegovgever.ch mit neuer GEVER-Version aktualisieren.
-  - `opengever.core`-Version im extends der beiden test- policies von [opengever.hatchery](https://github.com/4teamwork/opengever.hatchery) anpassen
+  - `opengever.core`-Version im extends der beiden test-policies von [opengever.hatchery](https://github.com/4teamwork/opengever.hatchery) anpassen
   - Deployments auf dem Server updaten mit `update_deployment -f`. Die beiden Deployments sind im gleichen Cluster und müssen nacheinander aktualisiert werden.
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
-- `opengever.core`-Version von [opengever.ftw](https://github.com/4teamwork/opengever.ftw) anpassen.
 - Bei Major-Release Release Notes auf [docs.onegovgever.ch](https://docs.onegovgever.ch/release-notes/) erstellen.
 - [optional] Bei Major-Release Sablon updaten, falls möglich/nötig (@siegy22 fragen)
 - [optional] Bei Major-Release Bumblebee updaten falls möglich (@siegy22 fragen)
@@ -18,6 +17,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
 - Ansible Playbook anpassen falls nötig (@siegy22 fragen, bezüglich ruby Versionen)
 - Bei einem Bugfix-Release mit backport Changelog im master aktualisieren.
 - Via Slack im `#python` Channel informieren (auch bei Minor, da nun relevant wegen CL-cleanup)
+- [für rc-Releases und alle nicht-Backports] `opengever.core`-Version im extends von [opengever.ftw](https://github.com/4teamwork/opengever.ftw) anpassen, und gever.4teamwork.ch aktualisieren.
 
 Falls Releases auf pypi nicht erscheinen, muss u.U. ein CDN purge durchgeführt werden:
 
