@@ -7,7 +7,7 @@ Hier eine kurze Checkliste um einen neuen Release zu erstellen:
   - bumblebee compatibility release nötig?
   - portal combaptibility release nötig?
 - test.onegovgever.ch mit neuer GEVER-Version aktualisieren.
-  - `opengever.core`-Version von [opengever.hatchery](https://github.com/4teamwork/opengever.hatchery) anpassen
+  - `opengever.core`-Version im extends der beiden test- policies von [opengever.hatchery](https://github.com/4teamwork/opengever.hatchery) anpassen
   - Deployments auf dem Server updaten mit `update_deployment -f`
 - Test-Konfiguration von [opengever.maintenance](https://github.com/4teamwork/opengever.maintenance) mit neuem Release ergänzen.
 - `opengever.core`-Version von [opengever.ftw](https://github.com/4teamwork/opengever.ftw) anpassen.
