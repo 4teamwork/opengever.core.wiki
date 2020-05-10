@@ -116,3 +116,15 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m index-checksums && \
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/activate_solr.py
   ```
+
+# Aktivierung Bumblebee
+
+- Bumblebee feature in Registry aktivieren
+  ```
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m activate
+  ```
+- Dokumente in Bumblebee registrieren
+  ```
+  screen -S bumblebee-store
+  sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m store
+  ```
