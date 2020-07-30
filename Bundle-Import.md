@@ -84,6 +84,16 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
 
 # Weiteres Bundle importieren
 
+- Cronjobs deaktivieren (ogds sync, packen)
+
+- Falls nötig (nur bei grossen Migrationen), ZODB cache size von instance0 auf 0 setzen um Memory-Verbrauch zu limitieren:
+  ```
+  vim parts/instance0/etc/zope.conf
+
+  <zodb_db main>
+    # Main database
+    cache-size 0
+  ```
 - Bumblebee feature flag deaktivieren (in Portal Registry)
 `opengever.bumblebee.interfaces.IGeverBumblebeeSettings.is_feature_enabled`
 
