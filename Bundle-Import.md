@@ -138,3 +138,11 @@ resp. `/apps/.opengever/bundle_ingestion/settings.json`
   screen -S bumblebee-store
   sudo -u zope bin/instance0 run src/opengever.maintenance/opengever/maintenance/scripts/bumblebee_installation.py -m store
   ```
+
+# Abschluss
+
+- Instanzen starten
+
+- LDAP Plugin IPropertiesPlugin an erste Stelle verschieben
+
+- Cron Jobs wieder aktivieren
